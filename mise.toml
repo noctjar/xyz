@@ -1,0 +1,25 @@
+[tools]
+xcodegen = "2.49.0"
+
+[tasks.gen]
+description = "Generate XYZ.xcodeproj from project.yml"
+run = "xcodegen generate --quiet"
+
+[tasks.build]
+description = "Build XYZ.app into build/"
+depends = ["gen"]
+run = "xcodebuild -project XYZ.xcodeproj -scheme XYZ -configuration Debug -destination 'platform=macOS,arch=arm64' -derivedDataPath build -quiet build"
+
+[tasks.release]
+description = "Build the Release XYZ.app into build/"
+depends = ["gen"]
+run = "xcodebuild -project XYZ.xcodeproj -scheme XYZ -configuration Release -destination 'platform=macOS,arch=arm64' -derivedDataPath build -quiet build"
+
+[tasks.dev]
+description = "Build and launch XYZ.app, replacing a running copy"
+depends = ["build"]
+run = "pkill -x XYZ || true; open build/Build/Products/Debug/XYZ.app"
+
+[tasks.test]
+description = "Run the XYZKit test suite"
+run = "swift test --package-path XYZKit"

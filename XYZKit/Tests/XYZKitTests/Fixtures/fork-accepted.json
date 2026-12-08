@@ -1,0 +1,26 @@
+{
+  "operationId": "op_0200",
+  "fork": {
+    "operationId": "op_0200",
+    "sourceSandboxId": "sbx_0001",
+    "childSandboxId": "sbx_0200",
+    "sourcePolicy": "pause_and_resume",
+    "phase": "queued",
+    "sourceRecovery": "pending",
+    "attempt": 0,
+    "createdAt": "2026-11-28T20:00:00.000Z",
+    "updatedAt": "2026-11-28T20:00:00.000Z"
+  },
+  "sandbox": {
+    "id": "sbx_0200",
+    "name": "my-agent-2",
+    "status": "provisioning",
+    "phase": "forking",
+    "allowedActions": ["cancel_transition"],
+    "privateMode": false,
+    "tier": "s",
+    "createdAt": "2026-11-28T20:00:00.000Z",
+    "updatedAt": "2026-11-28T20:00:00.000Z",
+    "fork": {"phase": "queued", "sourceRecovery": "pending", "error": null, "somethingNew": 1}
+  }
+}

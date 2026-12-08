@@ -1,0 +1,14 @@
+{
+  "sandboxId": "sbx_0100",
+  "name": "staging-bot",
+  "status": "provisioning",
+  "created": true,
+  "ready": false,
+  "readiness": "settling",
+  "httpsReady": false,
+  "baseUrl": null,
+  "boxToken": "bt_made_up_token",
+  "phase": "starting",
+  "allowedActions": ["cancel_transition"],
+  "somethingNew": {"nested": true}
+}

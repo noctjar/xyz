@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "Invalid API key.",
+    "requestId": "req_example",
+    "retryable": false,
+    "retryAfterMs": null,
+    "docsUrl": "https://zipbox.ai/docs/http-api"
+  }
+}

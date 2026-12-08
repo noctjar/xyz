@@ -1,0 +1,8 @@
+.env
+.DS_Store
+XYZ.xcodeproj/
+App/Info.plist
+App/XYZ.entitlements
+build/
+XYZKit/.build/
+.swiftpm/
